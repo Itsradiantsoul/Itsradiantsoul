@@ -4,10 +4,6 @@
 
 🎙️ Увлекаюсь аудио, и настройкой звука.
 
-### 🔊 Мои интересы
-- 🎧 Обработка звука
-- 🎛️ Equalizer APO и VST-плагины
-
 ### 📌 Мои проекты
 
 🎙️ **[Audio-processing-guide](https://github.com/Itsradiantsoul/Audio-processing-guide)**
