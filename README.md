@@ -4,7 +4,7 @@
 
 🎤 Увлекаюсь аудио, и настройкой звука.
 
-### 📌 Мои проекты
+### 📌 Мои проекты:
 
 🔊 **[Audio-processing-guide](https://github.com/Itsradiantsoul/Audio-processing-guide)**
 
